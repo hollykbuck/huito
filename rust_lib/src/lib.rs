@@ -32,7 +32,8 @@ pub extern "C" fn start_rust_worker(rb_ptr: *mut RingBuffer) {
                     break;
                 }
             } else {
-                thread::yield_now();
+                // Tighter spin for benchmark
+                std::hint::spin_loop();
             }
         }
     });
