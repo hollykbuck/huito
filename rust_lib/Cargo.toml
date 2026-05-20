@@ -7,4 +7,5 @@ edition = "2021"
 crate-type = ["staticlib", "cdylib"]
 
 [dependencies]
+sha2 = "0.10"
 
